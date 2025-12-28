@@ -1,0 +1,9 @@
+[2025-12-28 16:29:42.757883] {'username': 'admin', 'password': "' OR '1'='1"} => VULNERABLE (Login Bypassed)
+[2025-12-28 16:29:42.763724] {'username': "' OR '1'='1", 'password': 'anything'} => SAFE
+[2025-12-28 16:29:42.768079] {'username': "admin' --", 'password': 'x'} => VULNERABLE (Login Bypassed)
+[2025-12-28 16:39:39.684727] {'username': 'admin', 'password': "' OR '1'='1"} => SAFE
+[2025-12-28 16:39:39.691248] {'username': "' OR '1'='1", 'password': 'anything'} => SAFE
+[2025-12-28 16:39:39.695977] {'username': "admin' --", 'password': 'x'} => SAFE
+[2025-12-28 16:58:22.332902] {'username': 'admin', 'password': "' OR '1'='1"} => SAFE
+[2025-12-28 16:58:22.338810] {'username': "' OR '1'='1", 'password': 'anything'} => SAFE
+[2025-12-28 16:58:22.349581] {'username': "admin' --", 'password': 'x'} => SAFE
